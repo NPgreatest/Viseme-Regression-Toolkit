@@ -1,0 +1,10 @@
+librosa
+mediapipe
+moviepy
+numpy
+opencv-python
+pillow
+pyyaml
+scipy
+torch
+tqdm

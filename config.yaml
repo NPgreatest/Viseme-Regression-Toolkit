@@ -1,0 +1,21 @@
+dataset:
+  root: "data/pseudo"        # Location of pseudo-label training samples
+
+training:
+  batch_size: 4
+  epochs: 25
+  lr: 0.0001                 # Adam learning rate
+
+model:
+  n_mels: 80
+  hidden_size: 128
+  gru_layers: 2
+
+inference:
+  fps: 25                    # Viseme frame rate (must match render FPS)
+  smooth_sigma: 2            # Gaussian smoothing
+  smooth_alpha: 0.2          # EMA smoothing parameter
+
+renderer:
+  mouth_images: "renderer"   # Directory for mouth sprites
+  output: "out/output.mp4"

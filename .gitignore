@@ -1,0 +1,29 @@
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+data
+out
+
+# Virtual environments and tooling caches
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+plots
+# IDE metadata
+.idea/
+.vscode/
+
+# OS artifacts
+.DS_Store
+
+# Generated assets
+temp.wav
+*.mp4
+models/viseme_regressor.pt
+
+# Large local datasets (recreate via scripts)
+data/pseudo/
